@@ -28,3 +28,16 @@ class Queue:
     # method to find size
     def size(self):
         return len(self.queue)
+
+
+# Creating a queue 
+my_queue = Queue()
+
+# adding values
+my_queue.enqueue(5)
+my_queue.enqueue(4.5)
+my_queue.enqueue(5.7)
+my_queue.enqueue(55)
+my_queue.enqueue("hello")
+
+print("Queue is :",my_queue.queue)
