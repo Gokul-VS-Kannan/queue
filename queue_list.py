@@ -7,3 +7,9 @@ class Queue:
     def enqueue(self,value):
         self.queue.append(value)
         return self.queue
+    # method to remove elements FIFO rule
+    def dequeue(self):
+        if len(self.queue)==0:
+            return "Queue is empty"
+        else:
+            return self.queue.pop(0)
