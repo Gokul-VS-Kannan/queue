@@ -25,3 +25,6 @@ class Queue:
             return True
         else:
             return False
+    # method to find size
+    def size(self):
+        return len(self.queue)
