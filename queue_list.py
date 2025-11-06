@@ -41,3 +41,17 @@ my_queue.enqueue(55)
 my_queue.enqueue("hello")
 
 print("Queue is :",my_queue.queue)
+
+# checking size
+print("Size of Queue is:",my_queue.size())
+
+# checking dequeue method 
+print(my_queue.dequeue())
+print(my_queue.queue)
+
+# checking peek method after dequeue 
+print(my_queue.peek())
+print(my_queue.queue)
+
+# checking if queue is empty or not
+print(my_queue.isEmpty())
