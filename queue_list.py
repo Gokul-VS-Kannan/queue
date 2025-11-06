@@ -13,3 +13,9 @@ class Queue:
             return "Queue is empty"
         else:
             return self.queue.pop(0)
+    # method to check fist element
+    def peek(self):
+        if len(self.queue)==0:
+            return "Queue is empty"
+        else:
+            return self.queue[0]
