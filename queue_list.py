@@ -19,3 +19,9 @@ class Queue:
             return "Queue is empty"
         else:
             return self.queue[0]
+    # method to check queue is empty or not
+    def isEmpty(self):
+        if len(self.queue)==0:
+            return True
+        else:
+            return False
